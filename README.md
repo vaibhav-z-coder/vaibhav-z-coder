@@ -1,172 +1,215 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                         VAIBHAV SINGH                                   -->
+<!--                   VAIBHAV SINGH — GITHUB PROFILE README                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020617,35:0f172a,70:0c4a6e,100:0891b2&text=VAIBHAV%20SINGH&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20DEVOPS%20ENTHUSIAST%20%7C%20PROGRAMMER&descSize=17&descAlignY=61&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07070A,45:312E81,100:0891B2&text=VAIBHAV%20SINGH&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=WOCS%202026%20PROJECT%20ADMIN%20%E2%80%A2%20FULL-STACK%20%26%20AI%20SYSTEMS%20BUILDER&descSize=15&descAlignY=62&animation=twinkling" width="100%" alt="Vaibhav Singh Header"/>
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&width=880&lines=Project+Admin+%40+Winter+of+Code+Social+2026+%E2%9D%84%EF%B8%8F;Building+AI+Resume+Builder+%26+Real-World+TypeScript+Systems;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL+%E2%80%A2+Prisma+%E2%80%A2+Gemini+AI;C+%26+Java+Problem+Solver+%E2%80%A2+Docker+%26+Cloud-Native+Explorer" alt="Typing intro"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2300&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=Hello%2C+I'm+Vaibhav+Singh+%F0%9F%91%8B;I+build+practical+software+%F0%9F%9A%80;Java+%7C+JavaScript+%7C+SQL+%7C+Web+Technologies;Exploring+Docker+%7C+Kubernetes+%7C+Cloud+Native;Learning+DSA+%7C+Building+Projects+%7C+Exploring+Open+Source;Turning+ideas+into+working+software+%E2%9A%A1" alt="Animated typing introduction"/>
+<br/>
 
-<br><br>
-
+<a href="https://woc.codesocial.tech/">
+  <img src="https://img.shields.io/badge/WOCS%202026-Project%20Admin-6366F1?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="WOCS 2026 Project Admin"/>
+</a>
 <a href="https://github.com/vaibhav-z-coder">
-<img src="https://komarev.com/ghpvc/?username=vaibhav-z-coder&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=vaibhav-z-coder&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile Views"/>
 </a>
-
 <a href="https://github.com/vaibhav-z-coder?tab=followers">
-<img src="https://img.shields.io/github/followers/vaibhav-z-coder?style=for-the-badge&color=0ea5e9&label=FOLLOWERS"/>
+  <img src="https://img.shields.io/github/followers/vaibhav-z-coder?style=for-the-badge&color=0EA5E9&label=FOLLOWERS" alt="Followers"/>
 </a>
-
 <a href="https://github.com/vaibhav-z-coder?tab=repositories">
-<img src="https://img.shields.io/github/stars/vaibhav-z-coder?style=for-the-badge&color=f59e0b&label=TOTAL+STARS"/>
+  <img src="https://img.shields.io/github/stars/vaibhav-z-coder?style=for-the-badge&color=F59E0B&label=STARS" alt="Stars"/>
 </a>
 
 </div>
 
-<br>
-
 ---
 
-<div align="center">
-
-### `> whoami`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1000&color=94A3B8&center=true&vCenter=true&width=850&lines=Computer+Science+Student;Problem+Solver;Java+%26+Web+Developer;Cloud+Native+Explorer;Open+Source+Learner" alt="Animated role"/>
-
-</div>
-
----
-
-## 🧑‍💻 About Me
+## `01 //` Identity & Engineering Blueprint
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="54%" valign="top">
 
-I'm a Computer Science student who enjoys turning ideas into practical software.
-
-I like working across the stack — from building responsive interfaces to writing backend logic, connecting applications with databases, and exploring DevOps, cloud-native, and open-source technologies.
-
-### 🔭 Current Focus
-
-- 💻 Full-Stack Development
-- ☕ Java & JDBC
-- 🌐 JavaScript & Web Technologies
-- 🗄️ SQL & Database Systems
-- 🧠 Data Structures & Algorithms
-- 🐳 Docker & Containerization
-- ☸️ Kubernetes & Cloud-Native Technologies
-- 🔓 Open Source Contributions
-
-### 🎯 My Approach
-
-```text
-Learn → Build → Debug → Improve → Repeat
+```ts
+const vaibhav = {
+  role: "Full-Stack & AI Systems Builder",
+  openSource: "Project Admin @ Winter of Code Social 2026",
+  flagship: "ResumeBuilder_Ver1.0 (AI + ATS Engine)",
+  coreStack: ["TypeScript", "Next.js", "React", "Prisma", "PostgreSQL"],
+  systemsRoots: ["C", "Java", "Data Structures & Algorithms"],
+  cloudExploring: ["Docker", "Kubernetes", "Layer5 / Meshery"],
+  philosophy: "Understand internals. Ship clean systems. Mentor builders.",
+};
 ```
-</td> <td width="40%" valign="middle"> <div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=vaibhav-z-coder&show_icons=true&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=22d3ee&icon_color=38bdf8&text_color=cbd5e1&rank_icon=github" width="100%"/> <br> <img src="https://github-readme-streak-stats.demolab.com?user=vaibhav-z-coder&hide_border=true&background=00000000&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B" width="100%"/> </div> </td> </tr> </table>
 
-🏆 Open Source Recognition
-<div align="center"> <a href="https://cloud.layer5.io/user/6f229b78-5d16-4c33-94e9-64aa0616efc8?tab=badges&badge=first-design"> <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" width="170" alt="Layer5 First Design Badge"/> </a>
+</td>
+<td width="46%" valign="top">
 
-<br><br>
+### What Drives My Work
 
-<strong>Layer5 — First Design</strong>
+- **Systems Thinking:** Started with **C** and **Java** to understand memory, algorithms, and how software behaves under the hood.
+- **Product Engineering:** Building end-to-end **Next.js + PostgreSQL + Gemini AI** apps with real authentication, PDF/OCR pipelines, and clean APIs.
+- **Open Source Leadership:** Reviewing PRs, writing security & architecture issues, and mentoring contributors during **#WOCS2026**.
 
-<br><br>
+</td>
+</tr>
+</table>
 
-<a href="https://cloud.layer5.io/user/6f229b78-5d16-4c33-94e9-64aa0616efc8?tab=badges&badge=first-design"> <img src="https://img.shields.io/badge/VIEW%20BADGE-0891B2?style=for-the-badge&logo=layer5&logoColor=white"/> </a> </div>
+---
 
-🏅 Earned the First Design badge through hands-on exploration of Meshery Kanvas and cloud-native design workflows.
-⚡ Tech Stack
+## `02 //` Featured Builds & Open Source
+
+<table>
+<tr>
+<td width="33.3%" valign="top">
+
+### 📄 AI Resume Builder
+**`WOCS 2026 Official Project`**
+
+Full-stack ATS resume builder & analyzer powered by **Next.js 16, TypeScript, Prisma, PostgreSQL & Gemini AI** — with PDF/DOCX/OCR extraction and BYOK support.
+
+<br/>
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-18181B?style=flat-square&logo=github)](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0)
+[![Live](https://img.shields.io/badge/Live-Vercel-0EA5E9?style=flat-square&logo=vercel)](https://resume-builder-ver1-0-5yat.vercel.app)
+[![Issues](https://img.shields.io/badge/Contribute-WOCS%20Issues-6366F1?style=flat-square)](https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/issues)
+
+</td>
+<td width="33.3%" valign="top">
+
+### 🎬 MobZilla
+**`AI Video Discovery`**
+
+AI-powered movie and TV series identification engine that detects scenes directly from short video clips and YouTube Shorts links.
+
+<br/><br/>
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-18181B?style=flat-square&logo=github)](https://github.com/vaibhav-z-coder/MobZilla)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</td>
+<td width="33.3%" valign="top">
+
+### 🚚 Delivery & Event Systems
+**`Full-Stack Architecture`**
+
+Production-oriented web applications including **DeliveryAgentManagementSystem** and **EventListing**, focused on clean data modeling and responsive UIs.
+
+<br/>
+
+[![Delivery System](https://img.shields.io/badge/Delivery-System-18181B?style=flat-square&logo=github)](https://github.com/vaibhav-z-coder/DeliveryAgentManagementSystem)
+[![EventListing](https://img.shields.io/badge/Event-Listing-0891B2?style=flat-square&logo=github)](https://github.com/vaibhav-z-coder/EventListing)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03 //` Open Source Leadership & Recognition
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+
+### ❄️ Winter of Code Social 2026
+**Project Admin — AI Resume Builder**
+
+Leading open-source contributors across `Level 1`, `Level 2`, and `Level 3` issues — covering UI/UX, PostgreSQL migrations, API hardening, and automated testing.
+
+<br/>
+
+<a href="https://github.com/vaibhav-z-coder/ResumeBuilder_Ver1.0/issues">
+  <img src="https://img.shields.io/badge/Explore%20Open%20Issues-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore Open Issues"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<a href="https://cloud.layer5.io/user/6f229b78-5d16-4c33-94e9-64aa0616efc8?tab=badges&badge=first-design">
+  <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" width="135" alt="Layer5 First Design Badge"/>
+</a>
+
+**Layer5 — First Design**  
+*Hands-on contributor in Meshery Kanvas & cloud-native design workflows*
+
+<br/>
+
+<a href="https://cloud.layer5.io/user/6f229b78-5d16-4c33-94e9-64aa0616efc8?tab=badges&badge=first-design">
+  <img src="https://img.shields.io/badge/VIEW%20BADGE-0891B2?style=for-the-badge&logo=layer5&logoColor=white" alt="View Layer5 Badge"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04 //` Tech Stack & Toolbox
+
 <div align="center">
-💻 Languages
-<img src="https://skillicons.dev/icons?i=c,java,js&theme=dark"/>
 
-<br><br>
-
-🌐 Web Development
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark"/>
-
-<br><br>
-
-🗄️ Backend & Database
-<img src="https://skillicons.dev/icons?i=java,mysql&theme=dark"/>
-
-<br><br>
-
-☁️ DevOps & Cloud Native
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes&theme=dark"/>
-
-<br><br>
-
-🎨 Design
-<img src="https://skillicons.dev/icons?i=figma&theme=dark"/> <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="48"/> </div>
-🚀 What I'm Working On
-<div align="center"> <table> <tr> <td align="center" width="25%">
-☕
-
-Java
-
-OOP
-JDBC
-Servlets
-Collections
-
-</td> <td align="center" width="25%">
-🌐
-
-Web
-
-HTML
-CSS
-JavaScript
-Bootstrap
-
-</td> <td align="center" width="25%">
-☁️
-
-Cloud
-
-Docker
-Kubernetes
-Meshery
-Cloud Native
-
-</td> <td align="center" width="25%">
-🧠
-
-DSA
-
-Arrays
-Strings
-Hashing
-Algorithms
-
-</td> </tr> </table> </div>
-📈 GitHub Activity
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-z-coder&bg_color=00000000&color=38bdf8&line=22d3ee&point=f59e0b&area=true&hide_border=true&custom_title=VAIBHAV'S%20CONTRIBUTION%20ACTIVITY" width="100%"/> </div>
-🐍 Contribution Snake
-<div align="center"> <img src="https://github.com/vaibhav-z-coder/vaibhav-z-coder/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/> </div>
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vaibhav-z-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/vaibhav-z-coder)
+| Domain | Stack |
+| :---: | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,java,c,html,css&theme=dark" height="36" alt="Languages"/> |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,bootstrap,astro,figma&theme=dark" height="36" alt="Frontend"/> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,mysql&theme=dark" height="36" alt="Backend and Data"/> |
+| **Cloud & Tooling** | <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vercel&theme=dark" height="36" alt="Cloud and Tooling"/> |
 
 </div>
-🗂️ Top Contributed Repositories
-<div align="center"> <img src="https://github-contributor-stats.vercel.app/api?username=vaibhav-z-coder&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true" width="90%" alt="Top Contributed Repositories"/> </div>
-📊 Most Used Languages
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-z-coder&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=22D3EE&text_color=CBD5E1&langs_count=8" width="380"/> </div>
-🌐 Let's Connect
-<div align="center"> <a href="https://github.com/vaibhav-z-coder"> <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="mailto:vaibhav6240018@gmail.com"> <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/> </a> <a href="https://instagram.com/vaibhavsingh414128"> <img src="https://img.shields.io/badge/Instagram-EC4899?style=for-the-badge&logo=instagram&logoColor=white"/> </a> </div>
-💬 Developer Quote
-<div align="center"> <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" alt="Developer Quote"/> </div>
-🧭 My Development Loop
-<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2000&pause=700&color=22D3EE&center=true&vCenter=true&width=800&lines=IDEA+%E2%86%92+CODE+%E2%86%92+DEBUG+%E2%86%92+LEARN+%E2%86%92+SHIP;BUILD+%E2%86%92+BREAK+%E2%86%92+FIX+%E2%86%92+IMPROVE+%E2%86%92+REPEAT;LEARN.+BUILD.+CONTRIBUTE.+REPEAT.+%F0%9F%9A%80" alt="Development loop"/> </div>
+
+---
+
+## `05 //` GitHub Telemetry & Contribution Pulse
+
 <div align="center">
-// Thanks for visiting my profile 👋
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:164e63,100:020617&height=140&section=footer&animation=twinkling" width="100%"/> </div> ```
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaibhav-z-coder&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B0F19&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" width="100%" alt="Vaibhav GitHub Stats"/>
+</td>
+<td width="50%" align="center" valign="middle">
+  <img src="https://github-readme-streak-stats.demolab.com?user=vaibhav-z-coder&hide_border=true&background=0B0F19&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" width="100%" alt="Vaibhav Streak Stats"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-z-coder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=38BDF8&text_color=CBD5E1&langs_count=8" width="440" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-z-coder&bg_color=0B0F19&color=38BDF8&line=818CF8&point=F59E0B&area=true&hide_border=true&custom_title=CONTRIBUTION%20GRAPH" width="100%" alt="Contribution Graph"/>
+
+<br/>
+
+<img src="https://github.com/vaibhav-z-coder/vaibhav-z-coder/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## `06 //` Connect
+
+<div align="center">
+
+<a href="https://github.com/vaibhav-z-coder">
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:vaibhav6240018@gmail.com">
+  <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://instagram.com/vaibhavsingh414128">
+  <img src="https://img.shields.io/badge/Instagram-EC4899?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,55:312E81,100:07070A&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave"/>
+
+</div>
