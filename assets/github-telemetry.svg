@@ -1,0 +1,93 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#0D121F"/>
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="640" y="94" width="528" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Verified GitHub Stats (586px) -->
+  <rect x="2" y="2" width="586" height="296" rx="20" fill="url(#tBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">VERIFIED METRICS</text>
+  <text x="28" y="62" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">GitHub Activity Overview</text>
+  <text x="560" y="40" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">@vaibhav-z-coder</text>
+
+  <!-- 2x3 Metric Tiles -->
+  <rect x="28" y="84" width="168" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="44" y="110" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">CONTRIBUTIONS</text>
+  <text x="44" y="148" fill="#38BDF8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">267</text>
+
+  <rect x="209" y="84" width="168" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="225" y="110" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">COMMITS (1Y)</text>
+  <text x="225" y="148" fill="#A78BFA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">181</text>
+
+  <rect x="390" y="84" width="170" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="406" y="110" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">REPOSITORIES</text>
+  <text x="406" y="148" fill="#34D399" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">31</text>
+
+  <rect x="28" y="184" width="168" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="44" y="210" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">ACTIVE STREAK</text>
+  <text x="44" y="248" fill="#FBBF24" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800">4d</text>
+  <text x="180" y="246" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5">best 11d</text>
+
+  <rect x="209" y="184" width="168" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="225" y="210" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">PRS &amp; REVIEWS</text>
+  <text x="225" y="248" fill="#38BDF8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800">12</text>
+  <text x="362" y="246" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5">21 issues</text>
+
+  <rect x="390" y="184" width="170" height="86" rx="14" fill="#0F172A" stroke="#1E293B"/>
+  <text x="406" y="210" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">STARS / FOLLOW</text>
+  <text x="406" y="248" fill="#FDE68A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800">13 ★</text>
+  <text x="546" y="246" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5">5 foll.</text>
+
+  <!-- Right Card: Language Footprint (586px) -->
+  <rect x="612" y="2" width="586" height="296" rx="20" fill="url(#tBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="640" y="38" fill="#A78BFA" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">CODEBASE DISTRIBUTION</text>
+  <text x="640" y="62" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Most Used Languages</text>
+  <text x="1168" y="40" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">across 31 repos</text>
+
+  <rect x="640" y="94" width="528" height="14" rx="7" fill="#111827"/>
+  <g clip-path="url(#langBarClip)">
+    <rect x="640" y="94" width="280.4" height="14" fill="#38BDF8"/><rect x="920.4" y="94" width="147.6" height="14" fill="#FBBF24"/><rect x="1068.0" y="94" width="41.7" height="14" fill="#A78BFA"/><rect x="1109.7" y="94" width="22.29" height="14" fill="#3572A5"/><rect x="1131.99" y="94" width="20.41" height="14" fill="#FB7185"/><rect x="1152.4" y="94" width="12.38" height="14" fill="#F97316"/><rect x="1164.7800000000002" y="94" width="4" height="14" fill="#64748B"/>
+  </g>
+
+  
+    <rect x="640" y="138" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="656" cy="154" r="5" fill="#38BDF8"/>
+    <text x="670" y="158" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+    <text x="880" y="158" text-anchor="end" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">53.1%</text>
+    
+    <rect x="910" y="138" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="926" cy="154" r="5" fill="#FBBF24"/>
+    <text x="940" y="158" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+    <text x="1150" y="158" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">28.0%</text>
+    
+    <rect x="640" y="180" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="656" cy="196" r="5" fill="#A78BFA"/>
+    <text x="670" y="200" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">CSS</text>
+    <text x="880" y="200" text-anchor="end" fill="#A78BFA" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">7.9%</text>
+    
+    <rect x="910" y="180" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="926" cy="196" r="5" fill="#3572A5"/>
+    <text x="940" y="200" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python</text>
+    <text x="1150" y="200" text-anchor="end" fill="#3572A5" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">4.2%</text>
+    
+    <rect x="640" y="222" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="656" cy="238" r="5" fill="#FB7185"/>
+    <text x="670" y="242" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">HTML</text>
+    <text x="880" y="242" text-anchor="end" fill="#FB7185" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">3.9%</text>
+    
+    <rect x="910" y="222" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="926" cy="238" r="5" fill="#F97316"/>
+    <text x="940" y="242" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Java</text>
+    <text x="1150" y="242" text-anchor="end" fill="#F97316" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">2.3%</text>
+    
+    <rect x="640" y="264" width="254" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="656" cy="280" r="5" fill="#64748B"/>
+    <text x="670" y="284" fill="#E2E8F0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Other</text>
+    <text x="880" y="284" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">0.6%</text>
+    
+</svg>

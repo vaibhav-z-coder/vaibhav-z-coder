@@ -1,16 +1,17 @@
 <svg width="1200" height="58" viewBox="0 0 1200 58" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
-      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.1"/>
     </linearGradient>
   </defs>
-  <circle cx="14" cy="24" r="5" fill="#38BDF8">
+  <rect x="1" y="1" width="1198" height="54" rx="14" fill="#090D16" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="24" cy="28" r="5" fill="#38BDF8">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="32" y="29" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5">05 //</text>
-  <text x="90" y="29" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3">GITHUB TELEMETRY</text>
-  <text x="1196" y="28" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12">Activity, streaks &amp; language footprint.</text>
-  <rect x="0" y="46" width="1200" height="1.5" fill="url(#lineGrad)"/>
+  <text x="42" y="33" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.4">05 //</text>
+  <text x="100" y="33" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.2">GITHUB TELEMETRY</text>
+  <text x="1174" y="32" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12">Verified metrics, languages &amp; cyber-snake.</text>
+  <rect x="16" y="53" width="1168" height="1.5" fill="url(#lineGrad)"/>
 </svg>

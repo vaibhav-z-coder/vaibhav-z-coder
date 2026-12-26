@@ -5,15 +5,11 @@
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Project+Admin+%40+Winter+of+Code+Social+2026+%E2%9D%84%EF%B8%8F;Building+AI+Resume+Builder+%26+TypeScript+%2F+PostgreSQL+Systems;C+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Prisma+%E2%80%A2+Gemini+AI" alt="Animated developer tagline" />
-
-  <br/>
-
   <p align="center">
     <a href="https://woc.codesocial.tech/"><img src="https://img.shields.io/badge/WOCS%202026-Project%20Admin-4F46E5?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="WOCS 2026 Project Admin"/></a>
-    <a href="https://github.com/vaibhav-z-coder"><img src="https://komarev.com/ghpvc/?username=vaibhav-z-coder&style=for-the-badge&color=0891B2&label=VIEWS" alt="Profile Views"/></a>
     <a href="https://github.com/vaibhav-z-coder?tab=followers"><img src="https://img.shields.io/github/followers/vaibhav-z-coder?style=for-the-badge&color=0EA5E9&label=FOLLOWERS" alt="Followers"/></a>
     <a href="https://github.com/vaibhav-z-coder?tab=repositories"><img src="https://img.shields.io/github/stars/vaibhav-z-coder?style=for-the-badge&color=F59E0B&label=STARS" alt="Stars"/></a>
+    <a href="https://cloud.layer5.io/user/6f229b78-5d16-4c33-94e9-64aa0616efc8?tab=badges&badge=first-design"><img src="https://img.shields.io/badge/Layer5-First%20Design-0891B2?style=for-the-badge&logo=layer5&logoColor=white" alt="Layer5 First Design"/></a>
   </p>
 
 </div>
@@ -82,25 +78,11 @@
 
 <div align="center">
   <br/>
-
-  <a href="https://github.com/vaibhav-z-coder">
-    <img src="https://github-readme-stats.vercel.app/api?username=vaibhav-z-coder&show_icons=true&bg_color=090D16&title_color=38BDF8&text_color=94A3B8&icon_color=818CF8&border_color=1E293B&border_radius=16&hide_border=false&rank_icon=github" width="48.5%" alt="Vaibhav GitHub Stats" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/vaibhav-z-coder">
-    <img src="https://github-readme-streak-stats.demolab.com?user=vaibhav-z-coder&background=090D16&border=1E293B&stroke=1E293B&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideNums=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=16" width="48.5%" alt="Vaibhav GitHub Streak" />
-  </a>
+  <img src="./assets/github-telemetry.svg" width="100%" alt="Verified GitHub Activity & Most Used Languages" />
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav-z-coder&layout=compact&bg_color=090D16&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=16&hide_border=false&langs_count=8" width="460" alt="Most Used Languages" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav-z-coder&bg_color=090D16&color=38BDF8&line=818CF8&point=F59E0B&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" width="100%" alt="Contribution Graph" />
-
-  <br/>
-
-  <img src="https://github.com/vaibhav-z-coder/vaibhav-z-coder/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Cyber-Snake 52-Week Contribution Grid" />
 </div>
 
 <br/><br/>
@@ -122,5 +104,5 @@
 
   <br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06070B,35:1E1B4B,70:0891B2,100:38BDF8&height=105&section=footer&fontSize=0" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
 </div>
