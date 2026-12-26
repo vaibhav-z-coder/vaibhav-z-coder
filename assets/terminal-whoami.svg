@@ -1,0 +1,53 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#0D111C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Terminal Window (680px) -->
+  <rect x="2" y="2" width="690" height="256" rx="18" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="690" height="38" rx="18" fill="#0F172A"/>
+  <rect x="2" y="24" width="690" height="16" fill="#0F172A"/>
+  <circle cx="26" cy="21" r="5.5" fill="#F43F5E"/>
+  <circle cx="46" cy="21" r="5.5" fill="#FBBF24"/>
+  <circle cx="66" cy="21" r="5.5" fill="#34D399"/>
+  <text x="347" y="25" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12">vaibhav@macbook — ~/ResumeBuilder_Ver1.0</text>
+
+  <text x="26" y="72" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="44" y="72" fill="#F8FAFC" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5">whoami --details</text>
+  <text x="26" y="96" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">→ B.Tech CSE student &amp; Full-Stack Builder turning ideas into production apps.</text>
+
+  <text x="26" y="130" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="44" y="130" fill="#F8FAFC" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5">cat current_focus.json</text>
+  <text x="26" y="154" fill="#A7F3D0" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">&#123; "admin": "WOCS 2026", "building": "AI Resume + ATS Engine", "stack": "Next.js + TS + Prisma" &#125;</text>
+
+  <text x="26" y="188" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="44" y="188" fill="#F8FAFC" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5">git log -1 --oneline</text>
+  <text x="26" y="212" fill="#C4B5FD" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">main  Reviewing PRs, hardening auth &amp; mentoring open-source contributors</text>
+
+  <text x="26" y="240" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <rect x="44" y="227" width="9" height="16" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Philosophy / Approach Card (486px) -->
+  <rect x="712" y="2" width="486" height="256" rx="18" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="740" y="42" fill="#A78BFA" font-family="'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">ENGINEERING APPROACH</text>
+
+  <rect x="740" y="62" width="430" height="50" rx="12" fill="#111827" stroke="#1E293B"/>
+  <circle cx="762" cy="87" r="4.5" fill="#38BDF8"/>
+  <text x="778" y="83" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Systems First</text>
+  <text x="778" y="101" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Strong foundations in C, Java, SQL &amp; algorithmic thinking.</text>
+
+  <rect x="740" y="124" width="430" height="50" rx="12" fill="#111827" stroke="#1E293B"/>
+  <circle cx="762" cy="149" r="4.5" fill="#A78BFA"/>
+  <text x="778" y="145" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Full-Stack &amp; AI Pipelines</text>
+  <text x="778" y="163" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">End-to-end Next.js, Prisma, PostgreSQL &amp; Gemini integrations.</text>
+
+  <rect x="740" y="186" width="430" height="50" rx="12" fill="#111827" stroke="#1E293B"/>
+  <circle cx="762" cy="211" r="4.5" fill="#34D399"/>
+  <text x="778" y="207" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Build &amp; Mentor in Public</text>
+  <text x="778" y="225" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Leading open-source collaboration as a #WOCS2026 Project Admin.</text>
+</svg>
